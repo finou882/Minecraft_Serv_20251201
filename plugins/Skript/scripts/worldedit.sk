@@ -1,0 +1,402 @@
+#WORLDEDIT
+# Define the command for selecting the area
+command /select:
+    trigger:
+        # Prompt the player to select the first point of the area
+        message "Please right-click the first point of the area you wish to select." to player
+        wait for rightclick on block
+        set {_first} to location of event-block
+        
+        # Prompt the player to select the second point of the area
+        message "Please right-click the second point of the area you wish to select." to player
+        wait for rightclick on block
+        set {_second} to location of event-block
+        
+        # Confirm the selection
+        message "Area selected from {_first} to {_second}." to player
+
+# Define the command for filling the selected area
+command /wfill:
+    trigger:
+        # Prompt the player to specify the block to fill the area with
+        message "Please enter the ID or name of the block you wish to fill the area with." to player
+        set {_block} to player's message
+        
+        # Check if the block is valid
+        if {_block} is block:
+            # Fill the area with the specified block
+            loop blocks from {_first} to {_second}:
+                set loop-block to {_block}
+            message "Area filled with {_block}." to player
+        else:
+            message "{_block} is not a valid block." to player
+
+command /copy:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Copy the selected area to a buffer
+            set {_buffer} to blocks from {_first} to {_second}
+            message "Area copied to buffer." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /paste:
+    trigger:
+        # Check if the player has copied an area to the buffer
+        if {_buffer} is set:
+            # Prompt the player to specify the location to paste the area
+            message "Please right-click the location where you wish to paste the area." to player
+            wait for rightclick on block
+            set {_paste} to location of event-block
+            
+            # Paste the area to the specified location
+            loop {_buffer}:
+                set block at {_paste} to loop-block
+                add (1, 0, 0) to {_paste}
+            message "Area pasted to {_paste}." to player
+        else:
+            message "You must first copy an area using the /copy command." to player
+
+command /flip <horizontal|vertical>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Flip the selected area
+            if arg 1 is "horizontal":
+                loop blocks from {_first} to {_second} with step (1, 0, 0):
+                    set block at (x, y, (z * -1) + (({_second} - {_first})/2)) to loop-block
+            else if arg 1 is "vertical":
+                loop blocks from {_first} to {_second} with step (0, 0, 1):
+                    set block at (x, (y * -1) + (({_second} - {_first})/2), z) to loop-block
+            message "Area flipped {arg 1}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /rotate:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Rotate the selected area
+            loop blocks from {_first} to {_second} with step (1, 0, 0):
+                set block at (z, y, x) to loop-block
+            message "Area rotated 90 degrees." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /replace <old block> <new block>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Replace the blocks
+            loop blocks from {_first} to {_second}:
+                if loop-block is arg 1:
+                    set loop-block to arg 2
+            message "Replaced all {arg 1} blocks with {arg 2}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /walls <block>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Replace the outer blocks
+            loop blocks from {_first} to {_second} with step (1,0,0):
+                if loop-index-1 is 0 or loop-index-1 is {_second}-{_first}+1:
+                    set loop-block to arg 1
+            loop blocks from {_first} to {_second} with step (0,0,1):
+                if loop-index-2 is 0 or loop-index-2 is {_second}-{_first}+1:
+                    set loop-block to arg 1
+            loop blocks from {_first} to {_second} with step (0,1,0):
+                if loop-index-3 is 0 or loop-index-3 is {_second}-{_first}+1:
+                    set loop-block to arg 1
+            message "Replaced outer blocks with {arg 1}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /height <value>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Get the current height of the selection
+            set {_height} to y coordinate of {_second}
+            set {_difference} to arg 1 - {_height}
+            # Change the height of the selection
+            loop blocks from {_first} to {_second}:
+                set loop-block to air
+            set {_first} to (x coordinate of {_first}, arg 1, z coordinate of {_first})
+            set {_second} to (x coordinate of {_second}, arg 1, z coordinate of {_second})
+            loop blocks from {_first} to {_second}:
+                set loop-block to arg 2
+            message "Height of selection set to {arg 1}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /schematic <name>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Save the selected area to a schematic file
+            set {_schematic} to blocks from {_first} to {_second}
+            set {_schematicpath} to "plugins/WorldEdit/schematics"
+            set {_schematicname} to arg 1
+            save {_schematic} to file "{_schematicpath}/{_schematicname}.schematic"
+            message "Schematic saved as {_schematicname}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /loadschematic <name> [location]:
+    trigger:
+        # Load the schematic file
+        set {_schematicpath} to "plugins/WorldEdit/schematics"
+        set {_schematicname} to arg 1
+        set {_schematic} to file "{_schematicpath}/{_schematicname}.schematic"
+        
+        # Check if a location is specified
+        if arg 2 is not set:
+            message "Please specify a location to paste the schematic." to player
+        else:
+            # Paste the schematic at the specified location
+            set {_location} to arg 2
+            loop {_schematic}:
+                set block at {_location} to loop-block
+                add (1,0,0) to {_location}
+            message "Schematic {_schematicname} loaded at {_location}." to player
+
+command /removeentities:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Remove the entities
+            loop entities in {_first} to {_second}:
+                remove loop-entity
+            message "Entities removed." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /removeblocks <block>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Remove the blocks
+            loop blocks from {_first} to {_second}:
+                if loop-block is arg 1:
+                    set loop-block to air
+            message "Removed all {arg 1} blocks." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /regen:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Regenerate the terrain
+            regenerate chunks from {_first} to {_second}
+            message "Terrain regenerated." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /count <block>
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Count the number of the specified block
+            set {_count} to 0
+            loop blocks from {_first} to {_second}:
+                if loop-block is arg 1:
+                    add 1 to {_count}
+            message "There are {_count} of {arg 1} blocks in the selected area." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /setbiome <biome>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Set the biome of the selected area
+            loop blocks from {_first} to {_second} with step (16,0,16):
+                set biome at loop-block to arg 1
+            message "Biome of selection set to {arg 1}." to player
+        else:
+            message "You must first select an area using the /select"
+
+command /smooth <integer>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Smooth the selected area using the argument as the number of iterations
+            set {_iterations} to arg 1
+            repeat {_iterations} times:
+                loop blocks from {_first} to {_second}:
+                    # Calculate the average height of the surrounding blocks
+                    set {_averageHeight} to 0
+                    set {_blockCount} to 0
+                    loop blocks around loop-block:
+                        if loop-block is air:
+                            add 1 to {_blockCount}
+                            add loop-block's y-coordinate to {_averageHeight}
+                    if {_blockCount} is not 0:
+                        set {_averageHeight} to {_averageHeight} / {_blockCount}
+                        set loop-block's y-coordinate to {_averageHeight}
+            message "Area smoothed {arg 1} times." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /stack <times>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Check if a valid number is provided for the amount of times to stack the area
+            if arg 1 is int and arg 1 > 0:
+                set {_times} to arg 1
+            else:
+                set {_times} to 1
+            # Stack the selected area
+            set {_offset} to (0, 0, 0)
+            loop {_times} times:
+                loop blocks from {_first} to {_second}:
+                    set block at (add loop-block to {_offset}) to loop-block
+                add (0, 1, 0) to {_offset}
+            message "Area stacked {_times} times." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /hollow:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Create the hollowed out area
+            loop blocks from {_first} to {_second} with step (1, 0, 0):
+                if x is {_first} or x is {_second} or y is {_first} or y is {_second} or z is {_first} or z is {_second}:
+                    set loop-block to air
+            message "Area hollowed out." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /move <number> [direction]:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Set the direction to move the selection in
+            if arg 2 is set:
+                set {_direction} to arg 2
+            else:
+                set {_direction} to "up"
+                
+            # Get the amount to move the selection
+            set {_amount} to arg 1
+            
+            # Move the selection
+            if {_direction} is "up":
+                set {_first} to {_first} + (0, {_amount}, 0)
+                set {_second} to {_second} + (0, {_amount}, 0)
+            else if {_direction} is "down":
+                set {_first} to {_first} - (0, {_amount}, 0)
+                set {_second} to {_second} - (0, {_amount}, 0)
+            else if {_direction} is "north":
+                set {_first} to {_first} - (0, 0, {_amount})
+                set {_second} to {_second} - (0, 0, {_amount})
+            else if {_direction} is "south":
+                set {_first} to {_first} + (0, 0, {_amount})
+                set {_second} to {_second} + (0, 0, {_amount})
+            else if {_direction} is "west":
+                set {_first} to {_first} - ({_amount}, 0, 0)
+                set {_second} to {_second} - ({_amount}, 0, 0)
+            else if {_direction} is "east":
+                set {_first} to {_first} + ({_amount}, 0, 0)
+                set {_second} to {_second} + ({_amount}, 0, 0)
+            else:
+                message "Invalid direction. Use up, down, north, south, east or west."
+                stop
+            message "Selection moved {_amount} in the {_direction} direction."
+        else:
+            message "You must first select an area using the /select command."
+
+command /outline <block>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Outline the selected area with the specified block
+            set {_outlineBlock} to arg 1
+            loop blocks from {_first} to {_second} with step (1, 0, 0):
+                if loop-block is not {_outlineBlock} and (x = {_first}::x or x = {_second}::x or y = {_first}::y or y = {_second}::y or z = {_first}::z or z = {_second}::z):
+                    set loop-block to {_outlineBlock}
+            message "Outlined the selected area with {_outlineBlock}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /naturalize:
+trigger:
+# Check if the player has selected an area
+    if {_first} and {_second} are set:
+        # Replace stone blocks with dirt blocks
+        loop blocks from {_first} to {_second}:
+            if loop-block is stone:
+            set loop-block to dirt
+        message "Stone blocks replaced with dirt blocks." to player
+
+        # Add grass blocks on top of dirt blocks
+        loop blocks from {_first} to {_second} with step (0,1,0):
+            if loop-block-1 is dirt:
+                set loop-block to grass_block
+        message "Grass blocks added on top of dirt blocks." to player
+        
+        # Add trees in random locations within the selected area
+        loop 1000 times:
+            set {_random.x} to (random integer between (x coordinate of {_first}) and (x coordinate of {_second}))
+            set {_random.y} to (random integer between (y coordinate of {_first}) and (y coordinate of {_second}))
+            set {_random.z} to (random integer between (z coordinate of {_first}) and (z coordinate of {_second}))
+            set block at {_random.x} {_random.y} {_random.z} to oak_tree
+        message "Oak trees have been added to the selected area." to player
+        
+        # Add lakes in random locations within the selected area
+        loop 5 times:
+            set {_random.x} to (random integer between (x coordinate of {_first}) and (x coordinate of {_second}))
+            set {_random.z} to (random integer between (z coordinate of {_first}) and (z coordinate of {_second}))
+            set {_lake.y} to (highest solid block at {_random.x} {_random.z})
+            loop blocks from {_lake.y} to {_lake.y}-3 with step (0,-1,0):
+                set loop-block to water
+            message "Lakes have been added to the selected area." to player
+    else:
+        message "You must first select an area using the /select command." to player
+
+command /removeabove <height>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Remove blocks above the specified height
+            loop blocks from {_first} to {_second} with step (1, 0, 0):
+                if y > arg 1:
+                    set block at loop-block to air
+            message "Removed blocks above height {arg 1}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /removebelow <height>:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Remove blocks below the specified height
+            loop blocks from {_first} to {_second} with step (1, 0, 0):
+                if y < arg 1:
+                    set block at loop-block to air
+            message "Removed blocks below height {arg 1}." to player
+        else:
+            message "You must first select an area using the /select command." to player
+
+command /snow [height]:
+    trigger:
+        # Check if the player has selected an area
+        if {_first} and {_second} are set:
+            # Set the height of the snow layer
+            if arg 1 is set:
+                set {_height} to arg 1
+            else:
+                set {_height} to 1
+                # Apply the snow layer to the selected area
+                loop blocks from {_first} to {_second}:
+                    if loop-block is not air:
+                        set block above loop-block to snow layer {_height}
+                        message "Snow layer applied with a height of {_height}." to player
+        else:
+            message "You must first select an area using the /select command." to player

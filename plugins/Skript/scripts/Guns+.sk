@@ -1,0 +1,293 @@
+
+#Featured by Minecraft Citys - https://dsc.gg/mccitys - - (DeggerOne #7568) -
+#Fully made by (Discord) - (DeggerOne #7568) -
+
+on load:
+    send "Thanks for using Guns+ &c<3" to console
+
+command /Guns+ [<text>] [<text>]:
+    aliases: g+
+    permission: guns.cmd
+    trigger:
+        if arg-1 is set:
+            if arg-1 is "give":
+                if arg-2 is set:
+                    if arg-2 is "Glock" or "Glock 17":
+                        give player a stone hoe named "&6Glock 17"
+                        send "&8[&aGuns&6+&8] &agave you a &6Glock 17"
+                    if arg-2 is "AK" or "AK47":
+                        give player a golden hoe named "&6AK 47"
+                        send "&8[&aGuns&6+&8] &agave you a &6AK 47"
+                    if arg-2 is "M4":
+                        give player a iron hoe named "&6M4"
+                        send "&8[&aGuns&6+&8] &agave you a &6M4"
+                    if arg-2 is "M16":
+                        give player a diamond hoe named "&6M16"
+                        send "&8[&aGuns&6+&8] &agave you a &6M16"
+                    if arg-2 is "Sniper":
+                        give player a netherite hoe named "&6Sniper"
+                        send "&8[&aGuns&6+&8] &agave you a &6Sniper"
+                    if arg-2 is "Revolver":
+                        give player a wooden pickaxe named "&6Revolver"
+                        send "&8[&aGuns&6+&8] &agave you a &6Revolver"
+                    if arg-2 is "UZI":
+                        give player a wooden hoe named "&6UZI"
+                        send "&8[&aGuns&6+&8] &agave you a &6UZI"
+                    if arg-2 is "all":
+                        give player a wooden pickaxe named "&6Revolver"
+                        send "&8[&aGuns&6+&8] &agave you a &6Revolver"
+                        give player a netherite hoe named "&6Sniper"
+                        send "&8[&aGuns&6+&8] &agave you a &6Sniper"
+                        give player a diamond hoe named "&6M16"
+                        send "&8[&aGuns&6+&8] &agave you a &6M16"
+                        give player a iron hoe named "&6M4"
+                        send "&8[&aGuns&6+&8] &agave you a &6M4"
+                        give player a golden hoe named "&6AK 47"
+                        send "&8[&aGuns&6+&8] &agave you a &6AK 47"
+                        give player a stone hoe named "&6Glock 17"
+                        send "&8[&aGuns&6+&8] &agave you a &6Glock 17"
+                        give player a wooden hoe named "&6UZI"
+                        send "&8[&aGuns&6+&8] &agave you a &6UZI"
+            if arg-1 is "list":
+                send "&m-----------------------------"
+                send "      &8[&aGuns&6+ &aList&8]   "
+                send "&cGlock 17 &7(Glock) &8|  &aRevolver &7(Revolver)"
+                send "&aAK 47 &7(Ak)         &8|  &cM4 &7(M4)"
+                send "&cM16 &7(M16)         &8|  &aSniper &7(Sniper)"
+                send "&aUZI &7(UZI)"
+                send "&m-----------------------------"
+        else:
+            send "&8[&aGuns&6+&8] &c/Guns+ give Glock/AK/M4/M16/UZI/all"
+            send "&8[&aGuns&6+&8] &c/Guns+ list"
+
+on rightclick:
+    if player's tool is a stone hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player's tool by 0.5
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 1 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 0.2 second
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+on rightclick:
+    if player's tool is a golden hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player's tool by 0.3
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 1 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 0.1 seconds
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+on rightclick:
+    if player's tool is a iron hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player's tool by 0.2
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 1 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 0.07 seconds
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+
+on rightclick:
+    if player's tool is a diamond hoe:
+        if player has gunpowder:
+            damage player's tool by 0.5
+            push player 0.1 blocks backwards
+            shoot snowball at speed 3
+            remove 1 gunpowder from inventory of player
+            loop all players in radius 70 of player:
+                play sound "entity.generic.explode" to loop-player
+
+                    
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+
+on rightclick:
+    if player's tool is a wooden hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                loop all players in radius 70 of player:
+                    damage player's tool by 0.5
+                    push player 0.1 blocks backwards
+                    remove 4 gunpowder from inventory of player
+                    play sound "entity.generic.explode" to loop-player
+                    wait 0.1 seconds
+                    shoot snowball at speed 3
+                    play sound "entity.generic.explode" to loop-player
+                    wait 0.1 seconds
+                    shoot snowball at speed 3
+                    play sound "entity.generic.explode" to loop-player
+                    wait 0.1 seconds
+                    shoot snowball at speed 3
+                    play sound "entity.generic.explode" to loop-player
+
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+on rightclick:
+    if player's tool is a iron hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player's tool by 0.2
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 1 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 0.1 seconds
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+on rightclick:
+    if player's tool is a wooden pickaxe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player's tool by 0.2
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 1 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 0.2 seconds
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+on rightclick:
+    if player's tool is a netherite hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                damage player by 2
+                damage player's tool by 0.2
+                push player 0.1 blocks backwards
+                shoot snowball at speed 3
+                remove 30 gunpowder from inventory of player
+                loop all players in radius 70 of player:
+                    play sound "entity.generic.explode" to loop-player
+                    set {col::%player%} to true
+                    wait 15 seconds
+                    delete {col::%player%}
+        else:
+            play sound "music_disc.blocks" to player
+            stop
+
+
+
+on rightclick on entity:
+    if player's tool is a stone hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                shoot snowball at speed 3
+                push event-entity 0.2 blocks backwards
+
+on rightclick on entity:
+    if player's tool is a wooden pickaxe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                shoot snowball at speed 3
+                push event-entity 0.2 blocks backwards
+
+on rightclick on entity:
+    if player's tool is a golden hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                shoot snowball at speed 3
+                push event-entity 0.2 blocks backwards
+
+on rightclick on entity:
+    if player's tool is a iron hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                shoot snowball at speed 3
+                push event-entity 0.2 blocks backwards
+
+on rightclick on entity:
+    if player's tool is a diamond hoe:
+        if player has gunpowder:
+            if {col::%player%} is not set:
+                shoot snowball at speed 3
+                push event-entity 0.2 blocks backwards
+
+    
+
+#CHANGE THE DAMAGE MANUALY IF YOU WANT
+
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a stone hoe:
+            #trail projectile with crit
+            damage victim by 2.2
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a wooden pickaxe:
+            #trail projectile with crit
+            damage victim by 2.5
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a golden hoe:
+            #trail projectile with crit
+            damage the victim by 2.4
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a iron hoe:
+            #trail projectile with crit
+            damage the victim by 2.9
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a diamond hoe:
+            #trail projectile with crit
+            damage the victim by 3.2
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a netherite hoe:
+            #trail projectile with crit
+            damage the victim by 100
+on projectile hit:
+    if projectile is a snowball:
+        if shooter's tool is a wooden hoe:
+            #trail projectile with crit
+            damage the victim by 1
+
+
+
+#If you want to use it :D remove the #'s
+
+#on rightclick on glass pane:
+#    if player's held item is any hoe:
+#        set event-block to air
+#        wait 10 seconds
+#        set event-block to glass pane
+
+
+
+

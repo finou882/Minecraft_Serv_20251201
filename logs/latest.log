@@ -1,0 +1,998 @@
+[16:05:16] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.9+10-LTS; Eclipse Adoptium Temurin-21.0.9+10) on Windows 11 10.0 (amd64)
+[16:05:16] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.10-115-main@af06383 (2025-11-21T23:42:01Z) for Minecraft 1.21.10
+[16:05:17] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[16:05:18] [ServerMain/INFO]: [PluginInitializerManager] Initialized 5 plugins
+[16:05:18] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (5):
+ - DiscordSRV (1.30.1), Geyser-Spigot (2.9.1-SNAPSHOT), Skript (2.13.1), WildLoaders (2025.2), floodgate (2.2.5-SNAPSHOT (b121-55a85ec))
+[16:05:25] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[16:05:28] [ServerMain/INFO]: Loaded 1461 recipes
+[16:05:28] [ServerMain/INFO]: Loaded 1574 advancements
+[16:05:28] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[16:05:28] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 512.6ms
+[16:05:29] [Server thread/INFO]: Starting minecraft server version 1.21.10
+[16:05:29] [Server thread/INFO]: Loading properties
+[16:05:29] [Server thread/INFO]: This server is running Paper version 1.21.10-115-main@af06383 (2025-11-21T23:42:01Z) (Implementing API version 1.21.10-R0.1-SNAPSHOT)
+[16:05:29] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[16:05:29] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:05:29] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:05:30] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[16:05:31] [Server thread/INFO]: Default game type: SURVIVAL
+[16:05:31] [Server thread/INFO]: Generating keypair
+[16:05:31] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:05:31] [Server thread/INFO]: Using default channel type
+[16:05:31] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[16:05:31] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[16:05:33] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b121-55a85ec)
+[16:05:34] [Server thread/INFO]: [floodgate] Floodgateの起動に 1,171ms かかりました。
+[16:05:34] [Server thread/INFO]: [Skript] Loading server plugin Skript v2.13.1
+[16:05:34] [Server thread/INFO]: [WildLoaders] Loading server plugin WildLoaders v2025.2
+[16:05:34] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.9.1-SNAPSHOT
+[16:05:35] [Server thread/INFO]: [Geyser-Spigot] 拡張機能を読み込み中...
+[16:05:35] [Server thread/INFO]: [Geyser-Spigot] 0 拡張機能を読み込みました
+[16:05:35] [Server thread/INFO]: [DiscordSRV] Loading server plugin DiscordSRV v1.30.1
+[16:05:35] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[16:05:35] [Server thread/INFO]: Preparing level "world"
+[16:05:36] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[16:05:36] [Server thread/INFO]: Preparing spawn area: 100%
+[16:05:36] [Server thread/INFO]: Prepared spawn area in 2 ms
+[16:05:36] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[16:05:36] [Server thread/INFO]: Preparing spawn area: 100%
+[16:05:36] [Server thread/INFO]: Prepared spawn area in 2 ms
+[16:05:36] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[16:05:36] [Server thread/INFO]: Prepared spawn area in 1 ms
+[16:05:36] [Server thread/INFO]: Done preparing level "world" (0.709s)
+[16:05:36] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b121-55a85ec)
+[16:05:37] [Server thread/INFO]: [Skript] Enabling Skript v2.13.1
+[16:05:38] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] You're currently running the latest stable version of Skript.
+[16:05:40] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[16:05:40] [Server thread/INFO]: [WildLoaders] Enabling WildLoaders v2025.2
+[16:05:40] [Server thread/INFO]: [WildLoaders] ******** ENABLE START ********
+[16:05:40] [Server thread/INFO]: [WildLoaders] Loading configuration started...
+[16:05:40] [Server thread/INFO]: [WildLoaders]  - Found 2 chunk-loaders in config.yml.
+[16:05:40] [Server thread/INFO]: [WildLoaders] Loading configuration done (Took 61ms)
+[16:05:40] [Server thread/INFO]: [WildLoaders] Loading messages started...
+[16:05:40] [Server thread/INFO]: [WildLoaders]  - Found 25 messages in lang.yml.
+[16:05:40] [Server thread/INFO]: [WildLoaders] Loading messages done (Took 4ms)
+[16:05:40] [Server thread/INFO]: [WildLoaders] ******** ENABLE DONE ********
+[16:05:40] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.9.1-SNAPSHOT
+[16:05:42] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] Loaded 5650 aliases in 1644ms
+[16:05:42] [Server thread/INFO]: [DiscordSRV] Enabling DiscordSRV v1.30.1
+[16:05:43] [Server thread/INFO]: [spark] Starting background profiler...
+[16:05:43] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[16:05:43] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[16:05:43] [Server thread/INFO]: [Geyser-Spigot] 
+[16:05:43] [Server thread/INFO]: [Geyser-Spigot] Geyser バージョン 2.9.1-b999 (git-master-dbed595) を読み込んでいます
+[16:05:43] [Server thread/INFO]: [Geyser-Spigot] 
+[16:05:43] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[16:05:44] [pool-20-thread-1/WARN]: [DiscordSRV] 
+
+The current build of DiscordSRV is outdated by 10 commits! Get the latest build at your favorite distribution center.
+
+Modrinth: https://modrinth.com/plugin/discordsrv/
+Github: https://github.com/DiscordSRV/DiscordSRV/releases/
+Direct Download: https://get.discordsrv.com/
+
+[16:05:44] [DiscordSRV - Initialization/INFO]: [DiscordSRV] [JDA] Login Successful!
+[16:05:45] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] [JDA] Connected to WebSocket
+[16:05:46] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] [JDA] Finished Loading!
+[16:05:46] [DiscordSRV - Initialization/INFO]: [DiscordSRV] コンソールフォワーディングがチャンネルに割り当てられました TC:近藤海斗のログ(1443943788916637716)
+[16:05:49] [Server thread/INFO]: [Geyser-Spigot] UDP ポート 19132 で開始しました
+[16:05:49] [Server thread/INFO]: [Geyser-Spigot] 完了 (5.409s)！ /geyser help を実行してください！
+[16:05:49] [Server thread/INFO]: Running delayed init tasks
+[16:05:49] [Server thread/INFO]: [Skript] Loading variables...
+[16:05:49] [Server thread/INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[16:05:49] [Server thread/INFO]: [Skript] Line 200: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 4 spaces
+[16:05:49] [Server thread/INFO]:     Line: trigger:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 202: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 8 spaces
+[16:05:49] [Server thread/INFO]:     Line: if {_first} and {_second} are set:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 204: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:05:49] [Server thread/INFO]:     Line: set {_count} to 0
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 205: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:05:49] [Server thread/INFO]:     Line: loop blocks from {_first} to {_second}:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 206: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 16 spaces
+[16:05:49] [Server thread/INFO]:     Line: if loop-block is arg 1:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 207: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 20 spaces
+[16:05:49] [Server thread/INFO]:     Line: add 1 to {_count}
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 208: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:05:49] [Server thread/INFO]:     Line: message "There are {_count} of {arg 1} blocks in the selected area." to player
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 209: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 8 spaces
+[16:05:49] [Server thread/INFO]:     Line: else:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 210: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:05:49] [Server thread/INFO]:     Line: message "You must first select an area using the /select command." to player
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 328: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Empty configuration section! You might want to indent one or more of the subsequent lines to make them belong to this section or remove the colon at the end of the line if you don't want this line to start a section.
+[16:05:49] [Server thread/INFO]:     Line: command /naturalize:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 334: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Empty configuration section! You might want to indent one or more of the subsequent lines to make them belong to this section or remove the colon at the end of the line if you don't want this line to start a section.
+[16:05:49] [Server thread/INFO]:     Line: if loop-block is stone:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 199: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this structure: command /count <block>
+[16:05:49] [Server thread/INFO]:     Line: command /count <block>
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 328: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Required entry 'trigger' is missing
+[16:05:49] [Server thread/INFO]:     Line: command /naturalize:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 329: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this structure: trigger
+[16:05:49] [Server thread/INFO]:     Line: trigger:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 7: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this condition/effect: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:     Line: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 12: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this condition/effect: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:     Line: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 23: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this expression: 'player's message'
+[16:05:49] [Server thread/INFO]:     Line: set {_block} to player's message
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 39: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     {_buffer} can only be set to one class java.lang.Object, not more
+[16:05:49] [Server thread/INFO]:     Line: set {_buffer} to blocks from {_first} to {_second}
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 50: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't understand this condition/effect: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:     Line: wait for rightclick on block
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 54: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Can't loop '{_buffer}' because it's only a single value
+[16:05:49] [Server thread/INFO]:     Line: loop {_buffer}:
+[16:05:49] [Server thread/INFO]:  
+[16:05:49] [Server thread/INFO]: [Skript] Line 61: (worldedit.sk)
+[16:05:49] [Server thread/INFO]:     Unknown type 'horizontal|vertical'
+[16:05:49] [Server thread/INFO]:     Line: command /flip <horizontal|vertical>:
+[16:05:49] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 81: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this loop: 'blocks from {_first} to {_second} with step (1, 0, 0)'
+[16:05:50] [Server thread/INFO]:     Line: loop blocks from {_first} to {_second} with step (1, 0, 0):
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 87: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Unknown type 'old block'
+[16:05:50] [Server thread/INFO]:     Line: command /replace <old block> <new block>:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 99: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't use block as argument of a command
+[16:05:50] [Server thread/INFO]:     Line: command /walls <block>:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 117: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Unknown type 'value'
+[16:05:50] [Server thread/INFO]:     Line: command /height <value>:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 135: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Unknown type 'name'
+[16:05:50] [Server thread/INFO]:     Line: command /schematic <name>:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 148: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Unknown type 'name'
+[16:05:50] [Server thread/INFO]:     Line: command /loadschematic <name> [location]:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 171: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this loop: 'entities in {_first} to {_second}'
+[16:05:50] [Server thread/INFO]:     Line: loop entities in {_first} to {_second}:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 177: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't use block as argument of a command
+[16:05:50] [Server thread/INFO]:     Line: command /removeblocks <block>:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 194: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this condition/effect: regenerate chunks from {_first} to {_second}
+[16:05:50] [Server thread/INFO]:     Line: regenerate chunks from {_first} to {_second}
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 217: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this loop: 'blocks from {_first} to {_second} with step (16,0,16)'
+[16:05:50] [Server thread/INFO]:     Line: loop blocks from {_first} to {_second} with step (16,0,16):
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 229: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this section: repeat {_iterations} times
+[16:05:50] [Server thread/INFO]:     Line: repeat {_iterations} times:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 250: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this condition: 'arg 1 is int and arg 1 > 0'
+[16:05:50] [Server thread/INFO]:     Line: if arg 1 is int and arg 1 > 0:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 252: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     'else' has to be placed just after another 'if' or 'else if' section
+[16:05:50] [Server thread/INFO]:     Line: else:
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 255: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     {_offset} can only be set to one class java.lang.Object, not more
+[16:05:50] [Server thread/INFO]:     Line: set {_offset} to (0, 0, 0)
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [Server thread/INFO]: [Skript] Line 258: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this condition/effect: set block at (add loop-block to {_offset}) to loop-block
+[16:05:50] [Server thread/INFO]:     Line: set block at (add loop-block to {_offset}) to loop-block
+[16:05:50] [Server thread/INFO]:  
+[16:05:50] [User Authenticator #0/INFO]: UUID of player kotabutasan is 8b80ad70-c79d-470d-afa9-5b424e1ebd32
+[16:05:50] [Server thread/INFO]: [Skript] Line 269: (worldedit.sk)
+[16:05:50] [Server thread/INFO]:     Can't understand this loop: 'blocks from {_first} to {_second} with step (1, 0, 0)'
+[16:05:50] [Server thread/INFO]:     Line: loop blocks from {_first} to {_second} with step (1, 0, 0):
+[16:05:50] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 281: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     This command doesn't have a 2nd argument
+[16:05:51] [Server thread/INFO]:     Line: if arg 2 is set:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 283: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     'else' has to be placed just after another 'if' or 'else if' section
+[16:05:51] [Server thread/INFO]:     Line: else:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 291: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_first} + (0, {_amount}, 0)'
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} + (0, {_amount}, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 292: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_second} + (0, {_amount}, 0)'
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} + (0, {_amount}, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 294: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_first} - (0, {_amount}, 0)'
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} - (0, {_amount}, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 295: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_second} - (0, {_amount}, 0)'
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} - (0, {_amount}, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 297: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_first} - (0, 0, {_amount})'
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} - (0, 0, {_amount})
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 298: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_second} - (0, 0, {_amount})'
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} - (0, 0, {_amount})
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 300: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_first} + (0, 0, {_amount})'
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} + (0, 0, {_amount})
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 301: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't understand this expression: '{_second} + (0, 0, {_amount})'
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} + (0, 0, {_amount})
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 303: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Variables cannot be used here.
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} - ({_amount}, 0, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 304: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Variables cannot be used here.
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} - ({_amount}, 0, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 306: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Variables cannot be used here.
+[16:05:51] [Server thread/INFO]:     Line: set {_first} to {_first} + ({_amount}, 0, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 307: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Variables cannot be used here.
+[16:05:51] [Server thread/INFO]:     Line: set {_second} to {_second} + ({_amount}, 0, 0)
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 315: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Can't use block as argument of a command
+[16:05:51] [Server thread/INFO]:     Line: command /outline <block>:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 363: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Unknown type 'height'
+[16:05:51] [Server thread/INFO]:     Line: command /removeabove <height>:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 375: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     Unknown type 'height'
+[16:05:51] [Server thread/INFO]:     Line: command /removebelow <height>:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 392: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     This command doesn't have any arguments
+[16:05:51] [Server thread/INFO]:     Line: if arg 1 is set:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [Server thread/INFO]: [Skript] Line 394: (worldedit.sk)
+[16:05:51] [Server thread/INFO]:     'else' has to be placed just after another 'if' or 'else if' section
+[16:05:51] [Server thread/INFO]:     Line: else:
+[16:05:51] [Server thread/INFO]:  
+[16:05:51] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] ユーザー名 XPRO9087 (860) で接続しました
+[16:05:51] [localSession-7-2/INFO]: [Geyser-Spigot] XPRO9087 ( XPRO9087 としてログイン中) が Java サーバーに接続しました
+[16:05:51] [Server thread/INFO]: Thanks for using Guns+ <3
+[16:05:51] [Server thread/INFO]: [Skript] Loaded 2 scripts with a total of 45 structures in 2.55 seconds
+[16:05:51] [Server thread/INFO]: [Skript] Finished loading.
+[16:05:51] [Server thread/INFO]: Done (36.460s)! For help, type "help"
+[16:05:52] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [DiscordSRV]
+[16:05:52] [DiscordSRV - JDA Callback 0/INFO]: [DiscordSRV] Cleared all pre-existing slash commands in 1/1 guilds (0 cancelled)
+[16:05:53] [Server thread/INFO]: [WildLoaders] Trying to connect to local database (SQLite)...
+[16:05:53] [Server thread/INFO]: [WildLoaders] Successfully established connection with local database!
+[16:05:56] [Server thread/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fa4190bbec)
+[16:05:56] [Server thread/INFO]: .XPRO9087 joined the game
+[16:05:57] [Server thread/INFO]: .XPRO9087[/[0:0:0:0:0:0:0:1]:0] logged in with entity id 2 at ([world]-232.53403, 64.0, -36.225918)
+[16:05:57] [Server thread/INFO]: kotabutasan joined the game
+[16:05:57] [Server thread/INFO]: kotabutasan[/127.0.0.1:52090] logged in with entity id 1 at ([world]-276.58138413611175, 63.0, -30.81941996628881)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: java.lang.NoSuchMethodException: com.mojang.authlib.GameProfile.getProperties()
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at java.base/java.lang.Class.getMethod(Class.java:2397)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at io.papermc.reflectionrewriter.runtime.AbstractDefaultRulesReflectionProxy.getMethod(AbstractDefaultRulesReflectionProxy.java:100)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at io.papermc.paper.pluginremap.reflect.PaperReflectionHolder.getMethod(Unknown Source)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at DiscordSRV-Build-1.30.1.jar//github.scarsz.discordsrv.util.NMSUtil.<clinit>(NMSUtil.java:94)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at DiscordSRV-Build-1.30.1.jar//github.scarsz.discordsrv.DiscordSRV.getAvatarUrl(DiscordSRV.java:2110)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at DiscordSRV-Build-1.30.1.jar//github.scarsz.discordsrv.DiscordSRV.sendJoinMessage(DiscordSRV.java:1955)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at DiscordSRV-Build-1.30.1.jar//github.scarsz.discordsrv.listeners.PlayerJoinLeaveListener.lambda$onPlayerJoin$1(PlayerJoinLeaveListener.java:94)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+[16:05:58] [Craft Scheduler Thread - 3 - DiscordSRV/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[16:06:05] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[16:06:05] [localSession-7-3/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[16:06:06] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[16:06:06] [Server thread/INFO]: .TheticRat6111 joined the game
+[16:06:06] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 394 at ([world]-292.81314, 64.0, -91.94676)
+[16:06:22] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] ユーザー名 ReedyWool848047 (860) で接続しました
+[16:06:22] [localSession-7-4/INFO]: [Geyser-Spigot] ReedyWool848047 ( ReedyWool848047 としてログイン中) が Java サーバーに接続しました
+[16:06:23] [Server thread/INFO]: [floodgate] Floodgateの .ReedyWool848047 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fd4be000b6)
+[16:06:23] [Server thread/INFO]: .ReedyWool848047 joined the game
+[16:06:23] [Server thread/INFO]: .ReedyWool848047[/127.0.0.1:0] logged in with entity id 460 at ([world]-289.00122, 64.0, -91.4673)
+[16:06:36] [Async Chat Thread - #1/INFO]: [Not Secure] <.XPRO9087> cs
+[16:06:42] [Server thread/INFO]: .XPRO9087 issued server command: /cs
+[16:07:04] [Server thread/INFO]: .XPRO9087 issued server command: /sk reroad all
+[16:07:16] [Server thread/INFO]: .XPRO9087 issued server command: /sk reload all
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Loaded 5650 aliases in 530ms
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 200: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 4 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: trigger:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 202: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 8 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: if {_first} and {_second} are set:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 204: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: set {_count} to 0
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 205: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: loop blocks from {_first} to {_second}:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 206: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 16 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: if loop-block is arg 1:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 207: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 20 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: add 1 to {_count}
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 208: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: message "There are {_count} of {arg 1} blocks in the selected area." to player
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 209: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 8 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: else:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 210: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     indentation error: expected 0 spaces, but found 12 spaces
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: message "You must first select an area using the /select command." to player
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 328: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Empty configuration section! You might want to indent one or more of the subsequent lines to make them belong to this section or remove the colon at the end of the line if you don't want this line to start a section.
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: command /naturalize:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]: [Skript] Line 334: (worldedit.sk)
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Empty configuration section! You might want to indent one or more of the subsequent lines to make them belong to this section or remove the colon at the end of the line if you don't want this line to start a section.
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:     Line: if loop-block is stone:
+[16:07:16] [ForkJoinPool.commonPool-worker-8/INFO]:  
+[16:07:18] [Server thread/INFO]: Thanks for using Guns+ <3
+[16:07:53] [Server thread/INFO]: .XPRO9087 was blown up by Creeper
+[16:08:45] [Server thread/INFO]: kotabutasan was slain by .ReedyWool848047
+[16:08:54] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[16:09:33] [Server thread/INFO]: [Guns+] /Guns+ give Glock/AK/M4/M16/UZI/all
+[16:09:33] [Server thread/INFO]: [Guns+] /Guns+ list
+[16:10:00] [Server thread/INFO]: .XPRO9087 issued server command: /g+ give Glock
+[16:10:56] [Server thread/INFO]: .XPRO9087 issued server command: /g+ give AK
+[16:11:10] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a Revolver
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a Sniper
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a M16
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a M4
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a AK 47
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a Glock 17
+[16:12:00] [Server thread/INFO]: [Guns+] gave you a UZI
+[16:12:08] [Server thread/INFO]: .XPRO9087 issued server command: /g+ give all
+[16:12:08] [Server thread/INFO]: .XPRO9087 has completed the challenge [Serious Dedication]
+[16:18:25] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、XPRO9087 は Java サーバーから切断されました
+[16:18:25] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが切断しました
+[16:18:25] [Server thread/INFO]: .XPRO9087 lost connection: Disconnected
+[16:18:25] [Server thread/INFO]: .XPRO9087 left the game
+[16:24:22] [Server thread/INFO]: .TheticRat6111 was slain by Spider
+[16:33:22] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、ReedyWool848047 は Java サーバーから切断されました
+[16:33:22] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgateの .ReedyWool848047 でログインしているプレイヤーが切断しました
+[16:33:22] [Server thread/INFO]: .ReedyWool848047 lost connection: Disconnected
+[16:33:22] [Server thread/INFO]: .ReedyWool848047 left the game
+[16:34:39] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] ユーザー名 ReedyWool848047 (860) で接続しました
+[16:34:39] [localSession-7-1/INFO]: [Geyser-Spigot] ReedyWool848047 ( ReedyWool848047 としてログイン中) が Java サーバーに接続しました
+[16:34:40] [Server thread/INFO]: [floodgate] Floodgateの .ReedyWool848047 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fd4be000b6)
+[16:34:40] [Server thread/INFO]: .ReedyWool848047 joined the game
+[16:34:40] [Server thread/INFO]: .ReedyWool848047[/127.0.0.1:0] logged in with entity id 10919 at ([world]2239.9304, 63.0, 252.93123)
+[16:35:54] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] ユーザー名 kokun0704 (860) で接続しました
+[16:35:54] [localSession-7-2/INFO]: [Geyser-Spigot] kokun0704 ( kokun0704 としてログイン中) が Java サーバーに接続しました
+[16:35:55] [Server thread/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01f499194d69)
+[16:35:55] [Server thread/INFO]: .kokun0704 joined the game
+[16:35:55] [Server thread/INFO]: .kokun0704[/127.0.0.1:0] logged in with entity id 11516 at ([world]-235.20879, 64.875, -30.30273)
+[16:39:21] [Server thread/WARN]: .kokun0704 moved wrongly!
+[16:42:40] [Server thread/WARN]: .kokun0704 moved wrongly!
+[16:44:13] [Server thread/WARN]: .kokun0704 moved wrongly!
+[16:45:35] [Server thread/INFO]: Gave 1 [Oak Wood] to kotabutasan
+[16:46:04] [Server thread/INFO]: Can't give more than 6400 of [Oak Log]
+[16:46:31] [Server thread/WARN]: Jungle Boat (vehicle of .ReedyWool848047) moved wrongly! 0.414306640625
+[16:46:31] [Server thread/WARN]: Jungle Boat (vehicle of .ReedyWool848047) moved wrongly! 0.724365234375
+[16:46:50] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:51] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:52] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:52] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:52] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:53] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:53] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:53] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:53] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:54] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:54] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:54] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:55] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:55] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:55] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:56] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:56] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:56] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:57] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:57] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:57] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:58] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:58] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:59] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:59] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:46:59] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:00] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:00] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:00] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:01] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:01] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:01] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:02] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:02] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:02] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:47:33] [Server thread/INFO]: Killed 3531 entities
+[16:47:35] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、TheticRat6111 は Java サーバーから切断されました
+[16:47:35] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが切断しました
+[16:47:35] [Server thread/INFO]: .TheticRat6111 lost connection: Disconnected
+[16:47:35] [Server thread/INFO]: .TheticRat6111 left the game
+[16:47:39] [Server thread/INFO]: Killed 2 entities
+[16:47:41] [Server thread/INFO]: Killed Raw Beef
+[16:47:42] [Server thread/INFO]: Killed Wheat Seeds
+[16:47:59] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+...k_log 6400]<--[HERE]
+[16:48:02] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:03] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:03] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:04] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:04] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:05] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:05] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:06] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:06] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:07] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:08] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:08] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:09] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:09] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:10] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:10] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:11] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:11] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:12] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:14] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:15] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:15] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:16] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:16] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:16] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:17] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:17] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:17] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:18] [Server thread/INFO]: Gave 6400 [Oak Log] to kotabutasan
+[16:48:20] [Server thread/INFO]: Killed 2910 entities
+[16:48:38] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[16:48:38] [localSession-7-3/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[16:48:39] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[16:48:39] [Server thread/INFO]: .TheticRat6111 joined the game
+[16:48:39] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 27103 at ([world]-241.72827, 64.0, -55.217075)
+[16:50:38] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] ユーザー名 XPRO9087 (860) で接続しました
+[16:50:38] [localSession-7-4/INFO]: [Geyser-Spigot] XPRO9087 ( XPRO9087 としてログイン中) が Java サーバーに接続しました
+[16:50:39] [Server thread/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fa4190bbec)
+[16:50:39] [Server thread/INFO]: .XPRO9087 joined the game
+[16:50:39] [Server thread/INFO]: .XPRO9087[/[0:0:0:0:0:0:0:1]:0] logged in with entity id 27939 at ([world]-224.5, 69.0, -10.5)
+[16:51:09] [Server thread/INFO]: .TheticRat6111 was slain by Zombie
+[16:51:19] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[16:51:23] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[16:53:21] [Server thread/INFO]: Set the time to 13000
+[16:53:27] [Server thread/INFO]: Set the time to 1000
+[16:55:12] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode creative @s
+[16:55:12] [Server thread/INFO]: [.XPRO9087: Set own game mode to Creative Mode]
+[16:56:13] [Server thread/INFO]: kotabutasan has made the advancement [Suit Up]
+[16:56:36] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival @s
+[16:56:36] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[16:57:08] [Server thread/INFO]: .XPRO9087 has made the advancement [Isn't It Iron Pick]
+[16:59:18] [Server thread/INFO]: .TheticRat6111 fell from a high place
+[16:59:28] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode creative @s
+[16:59:28] [Server thread/INFO]: [.XPRO9087: Set own game mode to Creative Mode]
+[17:01:39] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival @s
+[17:01:39] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[17:01:56] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:01:56] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .ReedyWool848047]
+[17:02:01] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:01] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .ReedyWool848047]
+[17:02:04] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:04] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .kokun0704]
+[17:02:10] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:10] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .kokun0704]
+[17:02:13] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:13] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .ReedyWool848047]
+[17:02:19] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:19] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .kokun0704]
+[17:02:22] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:02:22] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to kotabutasan]
+[17:03:28] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[17:06:52] [Server thread/INFO]: .XPRO9087 issued server command: /locate monument
+[17:07:12] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[17:09:35] [Server thread/INFO]: .XPRO9087 issued server command: /give @s minecraft:sea_lantern 128
+[17:09:35] [Server thread/INFO]: [.XPRO9087: Gave 128 [Sea Lantern] to .XPRO9087]
+[17:09:44] [Server thread/INFO]: .XPRO9087 was slain by .ReedyWool848047
+[17:10:36] [Server thread/WARN]: Couldn't find profile with name: .ReedyWool868047
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name .reedywool868047
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103) ~[authlib-7.0.61.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-7.0.61.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:117) ~[paper-1.21.10.jar:?]
+	at com.destroystokyo.paper.profile.PaperGameProfileRepository.findProfileByName(PaperGameProfileRepository.java:49) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:74) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:144) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.arguments.GameProfileArgument.lambda$parse$0(GameProfileArgument.java:65) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.arguments.GameProfileArgument.getGameProfiles(GameProfileArgument.java:30) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.commands.BanPlayerCommands.lambda$register$0(BanPlayerCommands.java:28) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:105) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:458) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:364) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:352) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:343) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:597) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:553) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1821) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1618) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:430) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1338) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:384) ~[paper-1.21.10.jar:1.21.10-115-af06383]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:10:36] [Server thread/INFO]: That player does not exist
+[17:10:40] [Server thread/INFO]: Banned .ReedyWool848047: Banned by an operator.
+[17:10:40] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgateの .ReedyWool848047 でログインしているプレイヤーが切断しました
+[17:10:40] [localSession-7-1/INFO]: [Geyser-Spigot] このサーバーへのアクセスは禁止されています が原因で、ReedyWool848047 は Java サーバーから切断されました
+[17:10:40] [Server thread/INFO]: .ReedyWool848047 lost connection: You are banned from this server
+[17:10:40] [Server thread/INFO]: .ReedyWool848047 left the game
+[17:11:18] [Server thread/INFO]: Unbanned .ReedyWool848047
+[17:12:04] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] ユーザー名 ReedyWool848047 (860) で接続しました
+[17:12:04] [localSession-7-1/INFO]: [Geyser-Spigot] ReedyWool848047 ( ReedyWool848047 としてログイン中) が Java サーバーに接続しました
+[17:12:05] [Server thread/INFO]: [floodgate] Floodgateの .ReedyWool848047 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fd4be000b6)
+[17:12:05] [Server thread/INFO]: .ReedyWool848047 joined the game
+[17:12:05] [Server thread/INFO]: .ReedyWool848047[/127.0.0.1:0] logged in with entity id 38807 at ([world]-153.4653027347924, 69.24946599859094, -52.551909711930804)
+[17:13:02] [Server thread/INFO]: .TheticRat6111 was slain by kotabutasan
+[17:13:24] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:13:24] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .XPRO9087]
+[17:13:26] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:13:26] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .TheticRat6111]
+[17:13:28] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:13:28] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .ReedyWool848047]
+[17:13:30] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:13:30] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .XPRO9087]
+[17:13:32] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[17:13:32] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .ReedyWool848047]
+[17:14:13] [Server thread/INFO]: .kokun0704 has made the advancement [Isn't It Iron Pick]
+[17:15:23] [Server thread/INFO]: .TheticRat6111 was slain by .ReedyWool848047
+[17:16:10] [Server thread/INFO]: .kokun0704 has made the advancement [Not Today, Thank You]
+[17:16:16] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが切断しました
+[17:16:16] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、XPRO9087 は Java サーバーから切断されました
+[17:16:16] [Server thread/INFO]: .XPRO9087 lost connection: Disconnected
+[17:16:16] [Server thread/INFO]: .XPRO9087 left the game
+[17:26:07] [Server thread/INFO]: .kokun0704 has made the advancement [Diamonds!]
+[17:37:04] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが切断しました
+[17:37:04] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、TheticRat6111 は Java サーバーから切断されました
+[17:37:04] [Server thread/INFO]: .TheticRat6111 lost connection: Disconnected
+[17:37:04] [Server thread/INFO]: .TheticRat6111 left the game
+[17:40:09] [Server thread/INFO]: .ReedyWool848047 was doomed to fall by Husk
+[17:46:59] [Server thread/WARN]: .ReedyWool848047 moved wrongly!
+[17:52:26] [Server thread/INFO]: .ReedyWool848047 has made the advancement [The Cutest Predator]
+[17:53:05] [Server thread/INFO]: kotabutasan lost connection: Disconnected
+[17:53:05] [Server thread/INFO]: kotabutasan left the game
+[18:07:31] [Server thread/WARN]: .kokun0704 moved wrongly!
+[18:10:03] [Server thread/INFO]: .kokun0704 has made the advancement [Suit Up]
+[18:10:25] [Server thread/INFO]: .kokun0704 has made the advancement [We Need to Go Deeper]
+[18:13:42] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] ユーザー名 OxtailSalt21021 (860) で接続しました
+[18:13:42] [localSession-7-2/INFO]: [Geyser-Spigot] OxtailSalt21021 ( OxtailSalt21021 としてログイン中) が Java サーバーに接続しました
+[18:13:43] [Server thread/INFO]: [floodgate] Floodgateの .OxtailSalt21021 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01f1fa0cb4ef)
+[18:13:43] [Server thread/INFO]: .OxtailSalt21021 joined the game
+[18:13:43] [Server thread/INFO]: .OxtailSalt21021[/127.0.0.1:0] logged in with entity id 79302 at ([world]-232.98894, 64.0, -33.988514)
+[18:15:28] [Server thread/WARN]: .OxtailSalt21021 moved wrongly!
+[18:16:14] [Server thread/WARN]: .ReedyWool848047 moved wrongly!
+[18:16:16] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが切断しました
+[18:16:16] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、kokun0704 は Java サーバーから切断されました
+[18:16:16] [Server thread/INFO]: .kokun0704 lost connection: Disconnected
+[18:16:16] [Server thread/INFO]: .kokun0704 left the game
+[18:24:53] [Server thread/WARN]: .OxtailSalt21021 moved wrongly!
+[18:26:03] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] ユーザー名 XPRO9087 (860) で接続しました
+[18:26:03] [localSession-7-3/INFO]: [Geyser-Spigot] XPRO9087 ( XPRO9087 としてログイン中) が Java サーバーに接続しました
+[18:26:04] [Server thread/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fa4190bbec)
+[18:26:04] [Server thread/INFO]: .XPRO9087 joined the game
+[18:26:04] [Server thread/INFO]: .XPRO9087[/[0:0:0:0:0:0:0:1]:0] logged in with entity id 83681 at ([world]-231.35919, 69.0, -6.9347754)
+[18:32:24] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [Who is Cutting Onions?]
+[18:33:11] [Server thread/INFO]: .ReedyWool848047 has completed the challenge [Hot Tourist Destinations]
+[18:37:46] [Server thread/WARN]: [ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Entity uuid already exists: f10f8441-1a8c-44f7-9c9b-4186d5d24a3d, mapped to Strider['Strider'/88276, uuid='f10f8441-1a8c-44f7-9c9b-4186d5d24a3d', l='ServerLevel[world_nether]', x=348.00, y=31.00, z=-237.00, cpos=[21, -15], tl=0, v=false], can't add Strider['Strider'/88277, uuid='f10f8441-1a8c-44f7-9c9b-4186d5d24a3d', l='ServerLevel[world_nether]', x=362.00, y=31.00, z=-239.10, cpos=[22, -15], tl=0, v=false]
+[18:41:16] [Server thread/INFO]: .ReedyWool848047 has made the advancement [A Terrible Fortress]
+[18:41:36] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [Stay Hydrated!]
+[18:41:55] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Spooky Scary Skeleton]
+[18:44:43] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Into Fire]
+[18:50:35] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[18:50:35] [localSession-7-4/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[18:50:36] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[18:50:36] [Server thread/INFO]: .TheticRat6111 joined the game
+[18:50:36] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 92095 at ([world]-218.08939, 65.0, -45.36813)
+[18:57:49] [Server thread/INFO]: .TheticRat6111 was blown up by Creeper
+[18:57:58] [Server thread/INFO]: .XPRO9087 burned to death
+[18:58:24] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが切断しました
+[18:58:24] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、XPRO9087 は Java サーバーから切断されました
+[18:58:24] [Server thread/INFO]: .XPRO9087 lost connection: Disconnected
+[18:58:24] [Server thread/INFO]: .XPRO9087 left the game
+[19:20:33] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Take Aim]
+[19:20:55] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [Take Aim]
+[19:28:59] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [Eye Spy]
+[19:29:22] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Eye Spy]
+[19:29:32] [Server thread/INFO]: .TheticRat6111 has made the advancement [Eye Spy]
+[19:29:38] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] チャット: [Discord | 統合参加者] rinoa > はやくね
+[19:29:57] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] チャット: [Discord | 統合参加者] rinoa > 俺も連れてけ
+[19:30:07] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[19:30:15] [Server thread/WARN]: .ReedyWool848047 moved wrongly!
+[19:32:37] [Server thread/INFO]: .TheticRat6111 has made the advancement [Diamonds!]
+[19:34:24] [Server thread/INFO]: .ReedyWool848047 has made the advancement [The End?]
+[19:34:24] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [The End?]
+[19:34:24] [Server thread/INFO]: .TheticRat6111 has made the advancement [The End?]
+[19:34:25] [Server thread/INFO]: Scanning for legacy world dragon fight...
+[19:34:25] [Server thread/INFO]: Found that the dragon has not yet been killed in this world.
+[19:37:28] [Server thread/INFO]: .TheticRat6111 was doomed to fall by Ender Dragon
+[19:38:10] [Server thread/INFO]: [Not Secure] [Server] 近藤死んだ？
+[19:39:29] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] ユーザー名 XPRO9087 (860) で接続しました
+[19:39:29] [localSession-7-1/INFO]: [Geyser-Spigot] XPRO9087 ( XPRO9087 としてログイン中) が Java サーバーに接続しました
+[19:39:30] [Server thread/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fa4190bbec)
+[19:39:30] [Server thread/INFO]: .XPRO9087 joined the game
+[19:39:30] [Server thread/INFO]: .XPRO9087[/[0:0:0:0:0:0:0:1]:0] logged in with entity id 107744 at ([world]-113.0422, 66.0, -45.63253)
+[19:39:38] [Server thread/INFO]: .ReedyWool848047 was doomed to fall by Ender Dragon
+[19:40:04] [Server thread/INFO]: .TheticRat6111 was doomed to fall by Ender Dragon
+[19:40:11] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_nether run tp @p 0 50 0
+[19:40:11] [Server thread/INFO]: [.XPRO9087: Teleported .ReedyWool848047 to 0.500000, 50.000000, 0.500000]
+[19:40:34] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @p 0 50 0
+[19:40:35] [Server thread/INFO]: .XPRO9087 has made the advancement [The End?]
+[19:40:35] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 50.000000, 0.500000]
+[19:40:36] [Server thread/INFO]: .ReedyWool848047 tried to swim in lava to escape Hoglin
+[19:40:46] [Server thread/INFO]: .XPRO9087 suffocated in a wall
+[19:41:19] [Server thread/INFO]: .TheticRat6111 was killed by [Intentional Game Design]
+[19:41:38] [Server thread/INFO]: .OxtailSalt21021 was slain by Enderman
+[19:41:39] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 2000 0
+[19:41:39] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 2000.000000, 0.500000]
+[19:41:52] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode @p spactor
+[19:42:08] [Server thread/INFO]: .XPRO9087 fell from a high place
+[19:42:28] [Server thread/INFO]: .TheticRat6111 was slain by Ender Dragon
+[19:42:29] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spactator @s
+[19:42:48] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectetor @s
+[19:42:56] [Server thread/INFO]: .OxtailSalt21021 was doomed to fall by Ender Dragon
+[19:43:02] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectator @s
+[19:43:02] [Server thread/INFO]: [.XPRO9087: Set own game mode to Spectator Mode]
+[19:43:10] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 2000 0
+[19:43:10] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 2000.000000, 0.500000]
+[19:43:16] [Server thread/INFO]: .TheticRat6111 has made the advancement [Isn't It Iron Pick]
+[19:43:31] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival @s
+[19:43:31] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[19:43:35] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[19:43:50] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectator @s
+[19:43:50] [Server thread/INFO]: [.XPRO9087: Set own game mode to Spectator Mode]
+[19:44:17] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 70 0
+[19:44:17] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 70.000000, 0.500000]
+[19:44:26] [Server thread/INFO]: .OxtailSalt21021 was slain by Enderman
+[19:44:39] [Server thread/INFO]: .TheticRat6111 was doomed to fall by Ender Dragon
+[19:45:33] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[19:46:18] [Server thread/INFO]: .OxtailSalt21021 was slain by Enderman
+[19:46:19] [Server thread/INFO]: .TheticRat6111 was slain by Ender Dragon
+[19:47:03] [Server thread/INFO]: .OxtailSalt21021 was doomed to fall by Ender Dragon
+[19:47:25] [Server thread/INFO]: .TheticRat6111 has made the advancement [Free the End]
+[19:47:44] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival
+[19:47:44] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[19:47:44] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[19:48:32] [Server thread/INFO]: .OxtailSalt21021 has reached the goal [The Next Generation]
+[19:48:49] [Server thread/INFO]: .ReedyWool848047 has reached the goal [The Next Generation]
+[19:48:51] [Server thread/INFO]: .XPRO9087 was slain by Enderman
+[19:48:57] [Server thread/INFO]: .TheticRat6111 has reached the goal [The Next Generation]
+[19:48:58] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 70 0
+[19:48:58] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 70.000000, 0.500000]
+[19:49:50] [Server thread/INFO]: .OxtailSalt21021 was slain by .XPRO9087
+[19:49:59] [Server thread/INFO]: .XPRO9087 was slain by Enderman
+[19:50:05] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 70 0
+[19:50:05] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 70.000000, 0.500000]
+[19:51:16] [Server thread/INFO]: .XPRO9087 issued server command: /give @s minecraft:torch
+[19:51:16] [Server thread/INFO]: [.XPRO9087: Gave 1 [Torch] to .XPRO9087]
+[19:51:33] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[19:51:50] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 0 70 0
+[19:51:50] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 0.500000, 70.000000, 0.500000]
+[19:52:04] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectator @s
+[19:52:04] [Server thread/INFO]: [.XPRO9087: Set own game mode to Spectator Mode]
+[19:52:34] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival
+[19:52:34] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[19:52:43] [Server thread/INFO]: .XPRO9087 has reached the goal [The Next Generation]
+[19:56:08] [Server thread/INFO]: .XPRO9087 issued server command: /time set day
+[19:56:08] [Server thread/INFO]: [.XPRO9087: Set the time to 1000]
+[20:01:03] [Server thread/WARN]: .ReedyWool848047 moved wrongly!
+[20:02:39] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、TheticRat6111 は Java サーバーから切断されました
+[20:02:39] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが切断しました
+[20:02:39] [Server thread/INFO]: .TheticRat6111 lost connection: Disconnected
+[20:02:39] [Server thread/INFO]: .TheticRat6111 left the game
+[20:04:22] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[20:04:22] [localSession-7-2/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[20:04:23] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[20:04:23] [Server thread/INFO]: .TheticRat6111 joined the game
+[20:04:23] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 119066 at ([world]-1833.7233, 6.0, -91.30001)
+[20:04:33] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[20:14:01] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、TheticRat6111 は Java サーバーから切断されました
+[20:14:01] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが切断しました
+[20:14:01] [Server thread/INFO]: .TheticRat6111 lost connection: Disconnected
+[20:14:01] [Server thread/INFO]: .TheticRat6111 left the game
+[20:18:48] [Server thread/WARN]: .OxtailSalt21021 moved wrongly!
+[20:21:03] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、XPRO9087 は Java サーバーから切断されました
+[20:21:03] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが切断しました
+[20:21:03] [Server thread/INFO]: .XPRO9087 lost connection: Disconnected
+[20:21:03] [Server thread/INFO]: .XPRO9087 left the game
+[20:21:11] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] ユーザー名 XPRO9087 (860) で接続しました
+[20:21:11] [localSession-7-3/INFO]: [Geyser-Spigot] XPRO9087 ( XPRO9087 としてログイン中) が Java サーバーに接続しました
+[20:21:12] [Server thread/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fa4190bbec)
+[20:21:12] [Server thread/INFO]: .XPRO9087 joined the game
+[20:21:12] [Server thread/INFO]: .XPRO9087[/[0:0:0:0:0:0:0:1]:0] logged in with entity id 124907 at ([world]-230.02106, 73.0, -18.016861)
+[20:24:55] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Enchanter]
+[20:25:04] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] ユーザー名 kokun0704 (860) で接続しました
+[20:25:04] [localSession-7-4/INFO]: [Geyser-Spigot] kokun0704 ( kokun0704 としてログイン中) が Java サーバーに接続しました
+[20:25:04] [Server thread/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01f499194d69)
+[20:25:04] [Server thread/INFO]: .kokun0704 joined the game
+[20:25:04] [Server thread/INFO]: .kokun0704[/127.0.0.1:0] logged in with entity id 126114 at ([world]2341.4607, 71.0, 364.2205)
+[20:28:23] [Server thread/WARN]: .XPRO9087 moved wrongly!
+[20:30:17] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[20:30:17] [localSession-7-1/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[20:30:18] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[20:30:18] [Server thread/INFO]: .TheticRat6111 joined the game
+[20:30:18] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 128433 at ([world]-261.46045, 64.0, -3.4564648)
+[20:31:07] [Server thread/WARN]: .kokun0704 moved wrongly!
+[20:35:28] [Server thread/INFO]: .kokun0704 tried to swim in lava
+[20:38:22] [Server thread/INFO]: .XPRO9087 has made the advancement [Eye Spy]
+[20:38:38] [Server thread/INFO]: .kokun0704 drowned
+[20:38:50] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが切断しました
+[20:38:50] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、kokun0704 は Java サーバーから切断されました
+[20:38:50] [Server thread/INFO]: .kokun0704 lost connection: Disconnected
+[20:38:50] [Server thread/INFO]: .kokun0704 left the game
+[20:40:01] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Remote Getaway]
+[20:40:01] [Server thread/INFO]: .XPRO9087 has made the advancement [Remote Getaway]
+[20:40:02] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [Remote Getaway]
+[20:40:09] [Server thread/INFO]: .TheticRat6111 has made the advancement [Remote Getaway]
+[20:40:28] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[20:44:01] [Server thread/INFO]: .OxtailSalt21021 fell out of the world
+[20:44:06] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[20:44:13] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] ユーザー名 kokun0704 (860) で接続しました
+[20:44:13] [localSession-7-2/INFO]: [Geyser-Spigot] kokun0704 ( kokun0704 としてログイン中) が Java サーバーに接続しました
+[20:44:14] [Server thread/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01f499194d69)
+[20:44:14] [Server thread/INFO]: .kokun0704 joined the game
+[20:44:14] [Server thread/INFO]: .kokun0704[/127.0.0.1:0] logged in with entity id 136163 at ([world]-231.97054, 64.0, -34.88384)
+[20:45:30] [Server thread/INFO]: .TheticRat6111 was slain by Enderman
+[20:47:44] [Server thread/WARN]: .kokun0704 moved wrongly!
+[20:49:39] [Server thread/INFO]: .kokun0704 has made the advancement [Eye Spy]
+[20:49:46] [Server thread/WARN]: .kokun0704 moved wrongly!
+[20:50:01] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[20:50:05] [Server thread/INFO]: .kokun0704 has made the advancement [The End?]
+[20:52:01] [Server thread/INFO]: .XPRO9087 was slain by Enderman
+[20:52:34] [Server thread/INFO]: .XPRO9087 issued server command: /gamerule keepinventory true
+[20:52:57] [Server thread/INFO]: .kokun0704 has made the advancement [Remote Getaway]
+[20:53:03] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 80 58 1824
+[20:53:03] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 80.500000, 58.000000, 1824.500000]
+[20:53:36] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spatector
+[20:54:25] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectator @s
+[20:54:25] [Server thread/INFO]: [.XPRO9087: Set own game mode to Spectator Mode]
+[20:56:36] [Server thread/INFO]: .kokun0704 has made the advancement [The City at the End of the Game]
+[20:56:55] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @p
+[20:56:55] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .XPRO9087]
+[20:56:58] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @p
+[20:56:58] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .XPRO9087]
+[20:57:10] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[20:57:10] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .TheticRat6111]
+[20:58:32] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp .ReedyWool80847 80 58 1824
+[20:58:42] [Server thread/INFO]: .kokun0704 has made the advancement [Cover Me with Diamonds]
+[20:59:02] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[20:59:02] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .TheticRat6111]
+[20:59:35] [Server thread/WARN]: .kokun0704 moved too quickly! 7.715935707092285,-39.364054560661316,6.8371734619140625
+[20:59:35] [Server thread/WARN]: .kokun0704 moved too quickly! 7.715935707092285,-39.364054560661316,6.8371734619140625
+[20:59:35] [Server thread/WARN]: .kokun0704 moved too quickly! 7.715935707092285,-39.364054560661316,6.8371734619140625
+[20:59:35] [Server thread/WARN]: .kokun0704 moved too quickly! 7.715935707092285,-39.364054560661316,6.8371734619140625
+[21:00:16] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! 7.850618362426758,0.5079984664916992,-6.505221486091614
+[21:00:16] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! 7.783690000000007,0.5079960000000057,-6.547800000000052
+[21:00:41] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s @r
+[21:00:41] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to .TheticRat6111]
+[21:00:52] [Server thread/INFO]: .XPRO9087 issued server command: /kill @s
+[21:00:52] [Server thread/INFO]: .XPRO9087 was killed
+[21:00:52] [Server thread/INFO]: [.XPRO9087: Killed .XPRO9087]
+[21:01:07] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival
+[21:01:07] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[21:01:39] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode crative
+[21:01:47] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode creative
+[21:01:47] [Server thread/INFO]: [.XPRO9087: Set own game mode to Creative Mode]
+[21:04:41] [Server thread/INFO]: .TheticRat6111 fell out of the world
+[21:05:55] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival
+[21:05:55] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[21:07:16] [Server thread/INFO]: .TheticRat6111 fell out of the world
+[21:07:52] [Server thread/INFO]: .ReedyWool848047 has made the advancement [The City at the End of the Game]
+[21:07:54] [Server thread/INFO]: .TheticRat6111 tried to swim in lava
+[21:08:10] [Server thread/INFO]: .OxtailSalt21021 has made the advancement [The City at the End of the Game]
+[21:08:57] [Server thread/WARN]: .kokun0704 moved wrongly!
+[21:08:59] [Server thread/INFO]: .TheticRat6111 burned to death
+[21:09:02] [Server thread/WARN]: .kokun0704 moved too quickly! -6.263612151145935,-55.04392719268799,-5.01675820350647
+[21:09:02] [Server thread/WARN]: .kokun0704 moved too quickly! -6.263612151145935,-55.04392719268799,-5.01675820350647
+[21:09:02] [Server thread/WARN]: .kokun0704 moved too quickly! -6.263612151145935,-55.04392719268799,-5.01675820350647
+[21:09:02] [Server thread/WARN]: .kokun0704 moved too quickly! -6.263612151145935,-55.04392719268799,-5.01675820350647
+[21:09:02] [Server thread/WARN]: .kokun0704 moved too quickly! -6.263612151145935,-55.04392719268799,-5.01675820350647
+[21:09:02] [Server thread/INFO]: .kokun0704 has completed the challenge [Great View From Up Here]
+[21:10:53] [Server thread/INFO]: .TheticRat6111 was shot by Piglin
+[21:11:22] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -2.268157958984375,-25.542320728302002,-4.27758526802063
+[21:11:22] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -2.268157958984375,-25.542320728302002,-4.27758526802063
+[21:11:57] [Server thread/INFO]: .XPRO9087 issued server command: /execute in minecraft:the_end run tp @s 80 58 1824
+[21:11:57] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to 80.500000, 58.000000, 1824.500000]
+[21:12:08] [Server thread/INFO]: .TheticRat6111 tried to swim in lava
+[21:13:03] [Server thread/INFO]: .XPRO9087 issued server command: /locate end_city
+[21:14:08] [Server thread/INFO]: .TheticRat6111 was doomed to fall by Skeleton
+[21:14:27] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -7.167650461196899,-35.68748378753662,0.7294301986694336
+[21:14:27] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -7.167650461196899,-35.68748378753662,0.7294301986694336
+[21:14:27] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -7.167650461196899,-35.68748378753662,0.7294301986694336
+[21:14:33] [Server thread/INFO]: .OxtailSalt21021 was slain by Enderman
+[21:14:35] [Server thread/INFO]: .XPRO9087 issued server command: /locate end_city
+[21:15:26] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure endcity
+[21:15:33] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure end_city
+[21:15:33] [Server thread/INFO]: Locating element minecraft:end_city took 0 ms
+[21:15:55] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s -944 ~ 1312
+[21:15:55] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to -943.500000, 63.000000, 1312.500000]
+[21:16:07] [Server thread/INFO]: .XPRO9087 has made the advancement [The City at the End of the Game]
+[21:16:49] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[21:17:31] [Server thread/INFO]: .XPRO9087 issued server command: /give @s minecraft:bread 64
+[21:17:31] [Server thread/INFO]: [.XPRO9087: Gave 64 [Bread] to .XPRO9087]
+[21:18:30] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure end_chip
+[21:18:37] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure end_ship
+[21:21:55] [Server thread/INFO]: .OxtailSalt21021 fell out of the world
+[21:22:34] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure end_ship
+[21:22:42] [Server thread/WARN]: .kokun0704 moved too quickly! -4.965045928955078,-16.445884227752686,-1.6299915313720703
+[21:22:42] [Server thread/WARN]: .kokun0704 moved wrongly!
+[21:23:03] [Server thread/WARN]: .kokun0704 moved too quickly! -2.652772903442383,-11.269955158233643,-6.351232647895813
+[21:23:03] [Server thread/WARN]: .kokun0704 moved wrongly!
+[21:23:43] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spatector @s
+[21:24:00] [Server thread/WARN]: .kokun0704 moved too quickly! 7.897658348083496,1.2466707229614258,-7.843514561653137
+[21:24:00] [Server thread/WARN]: .kokun0704 moved too quickly! 7.898599999999988,1.2466699999999946,-7.843399999999747
+[21:24:12] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode spectator @s
+[21:24:12] [Server thread/INFO]: [.XPRO9087: Set own game mode to Spectator Mode]
+[21:24:54] [Server thread/INFO]: .XPRO9087 issued server command: /locate structure end_city
+[21:24:54] [Server thread/INFO]: Locating element minecraft:end_city took 0 ms
+[21:25:13] [Server thread/INFO]: .XPRO9087 issued server command: /tp @s -1568 ~ 1392
+[21:25:13] [Server thread/INFO]: [.XPRO9087: Teleported .XPRO9087 to -1567.500000, 77.125010, 1392.500000]
+[21:25:28] [Server thread/INFO]: .XPRO9087 issued server command: /gamemode survival
+[21:25:28] [Server thread/INFO]: [.XPRO9087: Set own game mode to Survival Mode]
+[21:25:44] [Server thread/INFO]: .ReedyWool848047 was slain by Shulker
+[21:27:09] [Server thread/INFO]: .XPRO9087 fell from a high place
+[21:27:35] [Server thread/INFO]: .TheticRat6111 was slain by Zombie
+[21:27:36] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、XPRO9087 は Java サーバーから切断されました
+[21:27:36] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgateの .XPRO9087 でログインしているプレイヤーが切断しました
+[21:27:36] [Server thread/INFO]: .XPRO9087 lost connection: Disconnected
+[21:27:36] [Server thread/INFO]: .XPRO9087 left the game
+[21:27:39] [Server thread/WARN]: .kokun0704 moved too quickly! -0.8478074073791504,-16.850866317749023,1.1682090759277344
+[21:27:39] [Server thread/WARN]: .kokun0704 moved wrongly!
+[21:27:51] [Server thread/WARN]: .kokun0704 moved too quickly! 7.150959014892578,-13.336682796478271,0.30661582946777344
+[21:27:51] [Server thread/WARN]: .kokun0704 moved too quickly! 7.150890000000118,-13.336683,0.3067999999998392
+[21:27:54] [Server thread/WARN]: .kokun0704 moved too quickly! 4.550473213195801,-13.18764615058899,6.4045305252075195
+[21:27:54] [Server thread/WARN]: .kokun0704 moved too quickly! -4.550673213195751,13.18764615058899,-6.4045305252075195
+[21:31:32] [Server thread/WARN]: .kokun0704 moved too quickly! -3.5293898582458496,-22.403170347213745,-2.7064857482910156
+[21:31:32] [Server thread/WARN]: .kokun0704 moved too quickly! -3.5293898582458496,-22.403170347213745,-2.7064857482910156
+[21:31:37] [Server thread/WARN]: .kokun0704 moved too quickly! -7.93352136015892,-1.700282096862793,-7.180204510688782
+[21:31:37] [Server thread/WARN]: .kokun0704 moved too quickly! -8.227300000000014,-1.7002829999999989,-7.148000000000138
+[21:33:27] [User Authenticator #1/INFO]: UUID of player kotabutasan is 8b80ad70-c79d-470d-afa9-5b424e1ebd32
+[21:33:28] [Server thread/INFO]: kotabutasan joined the game
+[21:33:28] [Server thread/INFO]: kotabutasan[/127.0.0.1:65453] logged in with entity id 170442 at ([world]-282.52071277453615, 63.0, -44.396521901809585)
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:34:02] [Server thread/WARN]: .kokun0704 moved too quickly! 7.130906105041504,-66.44094133377075,3.1460933685302734
+[21:36:25] [Server thread/INFO]: kotabutasan has made the advancement [We Need to Go Deeper]
+[21:37:15] [Server thread/INFO]: .TheticRat6111 was slain by Zombified Piglin
+[21:40:02] [Server thread/INFO]: kotabutasan has made the advancement [Eye Spy]
+[21:40:11] [Server thread/INFO]: kotabutasan has made the advancement [The End?]
+[21:40:11] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[21:40:11] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[21:40:12] [Server thread/WARN]: .TheticRat6111 moved wrongly!
+[21:40:31] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] ユーザー名 Meganeeeeeeeeee (860) で接続しました
+[21:40:31] [localSession-7-3/INFO]: [Geyser-Spigot] Meganeeeeeeeeee ( Meganeeeeeeeeee としてログイン中) が Java サーバーに接続しました
+[21:40:32] [Server thread/INFO]: [floodgate] Floodgateの .Meganeeeeeeeeee でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01f16f117434)
+[21:40:32] [Server thread/INFO]: .Meganeeeeeeeeee joined the game
+[21:40:32] [Server thread/INFO]: .Meganeeeeeeeeee[/127.0.0.1:0] logged in with entity id 176787 at ([world]-224.99428, 64.0, -39.913338)
+[21:40:52] [Server thread/INFO]: kotabutasan has made the advancement [Remote Getaway]
+[21:41:11] [Server thread/INFO]: kotabutasan was slain by Enderman
+[21:41:53] [Server thread/INFO]: .kokun0704 fell out of the world
+[21:42:28] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! 7.043214797973633,-3.866133689880371,-7.288410723209381
+[21:42:28] [Server thread/WARN]: .OxtailSalt21021 moved too quickly! -7.031714797973791,3.866133689880371,7.335514723209386
+[21:43:53] [Server thread/INFO]: .OxtailSalt21021 was shot by Skeleton
+[21:44:13] [Server thread/INFO]: .OxtailSalt21021 tried to swim in lava
+[21:45:15] [Server thread/INFO]: .OxtailSalt21021 tried to swim in lava
+[21:45:36] [Server thread/INFO]: .OxtailSalt21021 tried to swim in lava
+[21:48:03] [Server thread/WARN]: .kokun0704 moved wrongly!
+[21:49:00] [Server thread/INFO]: .kokun0704 was slain by Cave Spider
+[21:49:03] [Server thread/INFO]: .TheticRat6111 was blown up by Creeper
+[21:51:13] [Server thread/WARN]: .Meganeeeeeeeeee moved wrongly!
+[21:55:29] [Server thread/INFO]: .ReedyWool848047 has made the advancement [Cover Me with Diamonds]
+[21:59:31] [Server thread/WARN]: .kokun0704 moved too quickly! 6.505280494689941,-19.649555206298828,1.0244064331054688
+[21:59:31] [Server thread/WARN]: .kokun0704 moved too quickly! 6.505280494689941,-19.649555206298828,1.0244064331054688
+[22:04:56] [Server thread/INFO]: kotabutasan has made the advancement [The City at the End of the Game]
+[22:05:20] [Server thread/INFO]: kotabutasan has reached the goal [Sky's the Limit]
+[22:05:26] [Server thread/INFO]: kotabutasan has made the advancement [Diamonds!]
+[22:05:31] [Server thread/INFO]: kotabutasan has made the advancement [Cover Me with Diamonds]
+[22:05:44] [pool-20-thread-1/WARN]: [DiscordSRV] 
+
+The current build of DiscordSRV is outdated by 10 commits! Get the latest build at your favorite distribution center.
+
+Modrinth: https://modrinth.com/plugin/discordsrv/
+Github: https://github.com/DiscordSRV/DiscordSRV/releases/
+Direct Download: https://get.discordsrv.com/
+
+[22:05:47] [Server thread/INFO]: kotabutasan has made the advancement [Local Brewery]
+[22:06:21] [Server thread/INFO]: .kokun0704 has reached the goal [Sky's the Limit]
+[22:07:34] [Server thread/INFO]: .kokun0704 has made the advancement [Local Brewery]
+[22:07:38] [Server thread/INFO]: .TheticRat6111 fell from a high place
+[22:08:26] [Server thread/INFO]: .TheticRat6111 was shot by Skeleton
+[22:08:52] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、TheticRat6111 は Java サーバーから切断されました
+[22:08:52] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが切断しました
+[22:08:52] [Server thread/INFO]: .TheticRat6111 lost connection: Disconnected
+[22:08:52] [Server thread/INFO]: .TheticRat6111 left the game
+[22:09:43] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgateの .kokun0704 でログインしているプレイヤーが切断しました
+[22:09:43] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] 総合版クライアントが切断されました が原因で、kokun0704 は Java サーバーから切断されました
+[22:09:43] [Server thread/INFO]: .kokun0704 lost connection: Disconnected
+[22:09:43] [Server thread/INFO]: .kokun0704 left the game
+[22:11:46] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] ユーザー名 TheticRat6111 (860) で接続しました
+[22:11:46] [localSession-7-4/INFO]: [Geyser-Spigot] TheticRat6111 ( TheticRat6111 としてログイン中) が Java サーバーに接続しました
+[22:11:46] [Server thread/INFO]: [floodgate] Floodgateの .TheticRat6111 でログインしているプレイヤーが参加しました (UUID: 00000000-0000-0000-0009-01fc2909dc79)
+[22:11:46] [Server thread/INFO]: .TheticRat6111 joined the game
+[22:11:46] [Server thread/INFO]: .TheticRat6111[/127.0.0.1:0] logged in with entity id 198752 at ([world]-221.92989, 64.0, -59.020992)
+[22:13:07] [Server thread/INFO]: .Meganeeeeeeeeee has made the advancement [Hot Stuff]
+[22:13:24] [Server thread/INFO]: .OxtailSalt21021 burned to death
+[22:13:26] [Server thread/INFO]: .Meganeeeeeeeeee has made the advancement [Acquire Hardware]
+[22:15:39] [Server thread/WARN]: .ReedyWool848047 moved wrongly!
+[22:20:02] [Server thread/INFO]: .Meganeeeeeeeeee fell from a high place
+[22:22:01] [Server thread/INFO]: .TheticRat6111 was slain by Zombie
+[22:24:19] [Server thread/WARN]: .TheticRat6111 moved wrongly!
